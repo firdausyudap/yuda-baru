@@ -1,4 +1,3 @@
-
 const bioData = {
     nama : "firdaus yuda permana",
     umur : 21,
